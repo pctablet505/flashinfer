@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="602" viewBox="0 0 820 602" role="img" aria-label="SM120/SM121 gvr_2 top_k_varlen routing caps and multi-backend sub-microsecond benchmark matrix">
+<defs><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0b6b50"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/></marker></defs>
+<rect x="0.5" y="0.5" width="819" height="601" fill="#ffffff" rx="10" stroke="#d0d7de"/>
+<text x="18" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2328" font-weight="700">SM120/SM121 gvr_2 top_k_varlen: Hardware-Cap Routing &amp; Multi-Backend Speedups</text>
+<text x="18" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" fill="#57606a">RTX PRO 6000 (SM120, 188 SMs) · CUDA 13.0 · FP32, k = 2048 · cold-L2 rotating ring (&gt;200 MB, 20–48 reps, ≤0.10 µs res)</text>
+<rect x="18.0" y="56" width="325.1" height="23" fill="#ecfdf5" rx="5" stroke="#a7f3d0"/>
+<text x="180.55" y="70.685" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.1" fill="#065f46" font-weight="700" text-anchor="middle">Demoted B=64/128: 2.17×–2.33× vs radix · 2.06×–2.81× vs cutlass</text>
+<rect x="351.1" y="56" width="216.7" height="23" fill="#ecfdf5" rx="5" stroke="#a7f3d0"/>
+<text x="459.45000000000005" y="70.65" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" fill="#065f46" font-weight="700" text-anchor="middle">Prefill (sole): 3.43×–5.02× vs torch</text>
+<rect x="575.8" y="56" width="226.2" height="23" fill="#eff6ff" rx="5" stroke="#bfdbfe"/>
+<text x="688.9" y="70.685" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.1" fill="#1e40af" font-weight="700" text-anchor="middle">99,144 configs: 0 violations · 0 SM100 diffs</text>
+<rect x="18" y="90" width="456" height="158" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+<text x="30" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.0" fill="#1f2328" font-weight="700">5 Kernel Families: Total SMEM (dyn + static) vs SM120/121 Cap</text>
+<text x="30" y="131" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.9" fill="#1f2328" font-weight="700">reg</text>
+<rect x="114" y="121" width="113.8" height="14" fill="#158062" rx="2.5" stroke="#0f664d" stroke-width="0.7"/>
+<text x="222.8" y="131" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.8" fill="#ffffff" font-weight="700" text-anchor="end">82,944 B</text>
+<rect x="372" y="120" width="92" height="16" fill="#ecfdf5" rx="3.5" stroke="#a7f3d0"/>
+<text x="418.0" y="130.765" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.9" fill="#065f46" font-weight="700" text-anchor="middle">ALLOWED</text>
+<text x="30" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.9" fill="#1f2328" font-weight="700">regimg</text>
+<rect x="114" y="145" width="42.8" height="14" fill="#158062" rx="2.5" stroke="#0f664d" stroke-width="0.7"/>
+<text x="161.8" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.8" fill="#065f46" font-weight="700">31,232 B</text>
+<rect x="372" y="144" width="92" height="16" fill="#ecfdf5" rx="3.5" stroke="#a7f3d0"/>
+<text x="418.0" y="154.765" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.9" fill="#065f46" font-weight="700" text-anchor="middle">ALLOWED</text>
+<text x="30" y="179" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.9" fill="#1f2328" font-weight="700">main (R&gt;1)</text>
+<rect x="114" y="169" width="136.9" height="14" fill="#0b6b50" rx="2.5" stroke="#064e3b" stroke-width="0.7"/>
+<text x="245.9" y="179" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.8" fill="#ffffff" font-weight="700" text-anchor="end">99,848 B</text>
+<rect x="372" y="168" width="92" height="16" fill="#ecfdf5" rx="3.5" stroke="#a7f3d0"/>
+<text x="418.0" y="178.765" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.9" fill="#065f46" font-weight="700" text-anchor="middle">FITS (−1.5K)</text>
+<text x="30" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.9" fill="#1f2328" font-weight="700">main (R=1 big)</text>
+<rect x="114" y="193" width="226.8" height="14" fill="#f59e0b" rx="2.5" stroke="#b45309" stroke-width="0.7"/>
+<text x="335.8" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.8" fill="#ffffff" font-weight="700" text-anchor="end">165,384 B</text>
+<rect x="372" y="192" width="92" height="16" fill="#fffbeb" rx="3.5" stroke="#fde68a"/>
+<text x="418.0" y="202.765" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.9" fill="#92400e" font-weight="700" text-anchor="middle">DEMOTED</text>
+<text x="30" y="227" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.9" fill="#1f2328" font-weight="700">reg_clus/clus</text>
+<rect x="114" y="217" width="118" height="14" fill="#fff5f5" rx="2.5" stroke="#fca5a5" stroke-width="0.8" stroke-dasharray="3,2"/>
+<text x="173" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.7" fill="#991b1b" font-weight="600" text-anchor="middle">needs &gt; 1×1×1 CTA cluster</text>
+<rect x="372" y="216" width="92" height="16" fill="#fee2e2" rx="3.5" stroke="#fca5a5"/>
+<text x="418.0" y="226.765" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.9" fill="#991b1b" font-weight="700" text-anchor="middle">SKIPPED</text>
+<line x1="253.0" y1="117" x2="253.0" y2="236" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3.5,2.5"/>
+<text x="257.0" y="243" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.0" fill="#b91c1c" font-weight="700">101,376 B (99 KiB opt-in)</text>
+<rect x="484" y="90" width="318" height="158" fill="#ecfdf5" rx="8" stroke="#a7f3d0"/>
+<text x="496" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.0" fill="#065f46" font-weight="700">Runtime Capability Gating (gvr2_topk_host.py)</text>
+<rect x="494" y="116" width="298" height="37" fill="#ffffff" rx="5" stroke="#6ee7b7"/>
+<text x="502" y="129.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.6" fill="#065f46" font-weight="700">1. Cluster Cap</text>
+<text x="784" y="129.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.7" fill="#1f2328" font-weight="600" text-anchor="end">_supports_cluster() → major ∈ {9,10}</text>
+<text x="502" y="144.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.9" fill="#475569">Skips reg_clus &amp; clus; enforces cluster == 1 on SM120/121</text>
+<rect x="494" y="158" width="298" height="37" fill="#ffffff" rx="5" stroke="#6ee7b7"/>
+<text x="502" y="171.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.6" fill="#065f46" font-weight="700">2. Big-Slab Demote</text>
+<text x="784" y="171.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.7" fill="#1f2328" font-weight="600" text-anchor="end">_smem_optin() &lt; 170,000 B</text>
+<text x="502" y="186.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.9" fill="#475569">Disables R=1 1024-thr slab &amp; demotes prefill tier 0 → 1</text>
+<rect x="494" y="200" width="298" height="37" fill="#0b6b50" rx="5" stroke="#0b6b50"/>
+<text x="502" y="213.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.6" fill="#ffffff" font-weight="700">3. Paged pt_smem→0</text>
+<text x="784" y="213.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.7" fill="#d1fae5" font-weight="600" text-anchor="end">smem+2048+4·pt_smem &gt; max_smem</text>
+<text x="502" y="228.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.9" fill="#d1fae5">Drops 1024-entry (4 KiB) staging if tight (98,344+1,504 B)</text>
+<rect x="18" y="260" width="556" height="288" fill="#ffffff" rx="8" stroke="#e2e8f0"/>
+<text x="30" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f2328" font-weight="700">Decode Multi-Backend Speedup Matrix (gvr_2 hint-free vs Competitors)</text>
+<text x="564" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" fill="#57606a" text-anchor="end">Sub-label: competitor µs</text>
+<text x="30" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" fill="#475569" font-weight="700">Shape (B × L)</text>
+<text x="178" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" fill="#065f46" font-weight="700" text-anchor="middle">gvr_2 (hf / h)</text>
+<text x="286" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" fill="#1f2328" font-weight="700" text-anchor="middle">vs radix</text>
+<text x="398" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" fill="#1f2328" font-weight="700" text-anchor="middle">vs radix_cutlass</text>
+<text x="510" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" fill="#1f2328" font-weight="700" text-anchor="middle">vs torch.topk</text>
+<rect x="24" y="304" width="544" height="100" fill="#f0fdf9" rx="6" stroke="#6ee7b7" stroke-width="1.1"/>
+<rect x="28" y="307" width="114" height="13" fill="#0b6b50" rx="3" stroke="#0b6b50"/>
+<text x="85.0" y="316.02" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.2" fill="#ffffff" font-weight="700" text-anchor="middle">DEMOTED 33 ≤ B ≤ 148</text>
+<text x="30" y="339.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" fill="#065f46" font-weight="700">B=64   L=65,536</text>
+<text x="178" y="339.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#065f46" font-weight="700" text-anchor="middle">16.56 / 17.17</text>
+<rect x="235.0" y="324" width="102" height="23.5" fill="#0b6b50" rx="4" stroke="#08553f" stroke-width="0.7"/>
+<text x="286" y="334.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">2.17×</text>
+<text x="286" y="343.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">35.94 µs</text>
+<rect x="347.0" y="324" width="102" height="23.5" fill="#0b6b50" rx="4" stroke="#08553f" stroke-width="0.7"/>
+<text x="398" y="334.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">2.81×</text>
+<text x="398" y="343.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">46.47 µs</text>
+<rect x="459.0" y="324" width="102" height="23.5" fill="#065f46" rx="4" stroke="#064e3b" stroke-width="0.7"/>
+<text x="510" y="334.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">3.81×</text>
+<text x="510" y="343.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">63.12 µs</text>
+<text x="30" y="365.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" fill="#065f46" font-weight="700">B=64   L=262,144</text>
+<text x="178" y="365.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#065f46" font-weight="700" text-anchor="middle">52.47 / 52.51</text>
+<rect x="235.0" y="350" width="102" height="23.5" fill="#0b6b50" rx="4" stroke="#08553f" stroke-width="0.7"/>
+<text x="286" y="360.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">2.20×</text>
+<text x="286" y="369.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">115.38 µs</text>
+<rect x="347.0" y="350" width="102" height="23.5" fill="#0b6b50" rx="4" stroke="#08553f" stroke-width="0.7"/>
+<text x="398" y="360.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">2.06×</text>
+<text x="398" y="369.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">108.32 µs</text>
+<rect x="459.0" y="350" width="102" height="23.5" fill="#065f46" rx="4" stroke="#064e3b" stroke-width="0.7"/>
+<text x="510" y="360.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">3.25×</text>
+<text x="510" y="369.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">170.69 µs</text>
+<text x="30" y="391.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" fill="#065f46" font-weight="700">B=128  L=65,536</text>
+<text x="178" y="391.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#065f46" font-weight="700" text-anchor="middle">29.42 / 29.48</text>
+<rect x="235.0" y="376" width="102" height="23.5" fill="#0b6b50" rx="4" stroke="#08553f" stroke-width="0.7"/>
+<text x="286" y="386.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">2.33×</text>
+<text x="286" y="395.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">68.45 µs</text>
+<rect x="347.0" y="376" width="102" height="23.5" fill="#0b6b50" rx="4" stroke="#08553f" stroke-width="0.7"/>
+<text x="398" y="386.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">2.57×</text>
+<text x="398" y="395.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">75.51 µs</text>
+<rect x="459.0" y="376" width="102" height="23.5" fill="#065f46" rx="4" stroke="#064e3b" stroke-width="0.7"/>
+<text x="510" y="386.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">3.69×</text>
+<text x="510" y="395.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">108.63 µs</text>
+<text x="30" y="424.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" fill="#1f2328" font-weight="600">B=32   L=65,536</text>
+<text x="178" y="424.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#065f46" font-weight="700" text-anchor="middle">15.23 / 16.51</text>
+<rect x="235.0" y="409.0" width="102" height="23.5" fill="#158062" rx="4" stroke="#0f664d" stroke-width="0.7"/>
+<text x="286" y="419.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">1.32×</text>
+<text x="286" y="428.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">20.12 µs</text>
+<rect x="347.0" y="409.0" width="102" height="23.5" fill="#0b6b50" rx="4" stroke="#08553f" stroke-width="0.7"/>
+<text x="398" y="419.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">1.79×</text>
+<text x="398" y="428.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">27.20 µs</text>
+<rect x="459.0" y="409.0" width="102" height="23.5" fill="#065f46" rx="4" stroke="#064e3b" stroke-width="0.7"/>
+<text x="510" y="419.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">3.26×</text>
+<text x="510" y="428.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">49.58 µs</text>
+<rect x="24" y="434.5" width="544" height="25.5" fill="#f8fafc" rx="4"/>
+<text x="30" y="450.7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" fill="#1f2328" font-weight="600">B=1    L=1,048,576</text>
+<text x="178" y="450.7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#065f46" font-weight="700" text-anchor="middle">14.64 / 15.93</text>
+<rect x="235.0" y="435.5" width="102" height="23.5" fill="#ecfdf5" rx="4" stroke="#a7f3d0" stroke-width="0.7"/>
+<text x="286" y="446.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#065f46" font-weight="700" text-anchor="middle">1.03×</text>
+<text x="286" y="455.4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#047857" text-anchor="middle">15.03 µs</text>
+<rect x="347.0" y="435.5" width="102" height="23.5" fill="#0b6b50" rx="4" stroke="#08553f" stroke-width="0.7"/>
+<text x="398" y="446.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">1.61×</text>
+<text x="398" y="455.4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">23.59 µs</text>
+<rect x="459.0" y="435.5" width="102" height="23.5" fill="#065f46" rx="4" stroke="#064e3b" stroke-width="0.7"/>
+<text x="510" y="446.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">5.88×</text>
+<text x="510" y="455.4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">86.08 µs</text>
+<text x="30" y="477.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" fill="#1f2328" font-weight="600">B=4    L=262,144</text>
+<text x="178" y="477.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#065f46" font-weight="700" text-anchor="middle">14.93 / 16.02</text>
+<rect x="235.0" y="462.0" width="102" height="23.5" fill="#f8fafc" rx="4" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="286" y="472.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#475569" font-weight="700" text-anchor="middle">0.95×</text>
+<text x="286" y="481.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#64748b" text-anchor="middle">14.26 µs</text>
+<rect x="347.0" y="462.0" width="102" height="23.5" fill="#158062" rx="4" stroke="#0f664d" stroke-width="0.7"/>
+<text x="398" y="472.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">1.59×</text>
+<text x="398" y="481.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">23.69 µs</text>
+<rect x="459.0" y="462.0" width="102" height="23.5" fill="#065f46" rx="4" stroke="#064e3b" stroke-width="0.7"/>
+<text x="510" y="472.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">3.52×</text>
+<text x="510" y="481.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">52.57 µs</text>
+<rect x="24" y="487.5" width="544" height="25.5" fill="#f8fafc" rx="4"/>
+<text x="30" y="503.7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" fill="#1f2328" font-weight="600">B=1    L=262,144</text>
+<text x="178" y="503.7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#065f46" font-weight="700" text-anchor="middle">14.50 / 15.66</text>
+<rect x="235.0" y="488.5" width="102" height="23.5" fill="#fee2e2" rx="4" stroke="#fca5a5" stroke-width="0.7"/>
+<text x="286" y="499.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#991b1b" font-weight="700" text-anchor="middle">0.82×</text>
+<text x="286" y="508.4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#b91c1c" text-anchor="middle">11.84 µs</text>
+<rect x="347.0" y="488.5" width="102" height="23.5" fill="#158062" rx="4" stroke="#0f664d" stroke-width="0.7"/>
+<text x="398" y="499.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">1.48×</text>
+<text x="398" y="508.4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">21.53 µs</text>
+<rect x="459.0" y="488.5" width="102" height="23.5" fill="#065f46" rx="4" stroke="#064e3b" stroke-width="0.7"/>
+<text x="510" y="499.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">3.14×</text>
+<text x="510" y="508.4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">45.52 µs</text>
+<text x="30" y="530.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" fill="#1f2328" font-weight="600">B=16   L=16,384</text>
+<text x="178" y="530.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#065f46" font-weight="700" text-anchor="middle">13.55 / 14.80</text>
+<rect x="235.0" y="515.0" width="102" height="23.5" fill="#fee2e2" rx="4" stroke="#fca5a5" stroke-width="0.7"/>
+<text x="286" y="525.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#991b1b" font-weight="700" text-anchor="middle">0.68×</text>
+<text x="286" y="534.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#b91c1c" text-anchor="middle">9.26 µs</text>
+<rect x="347.0" y="515.0" width="102" height="23.5" fill="#158062" rx="4" stroke="#0f664d" stroke-width="0.7"/>
+<text x="398" y="525.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">1.35×</text>
+<text x="398" y="534.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">18.29 µs</text>
+<rect x="459.0" y="515.0" width="102" height="23.5" fill="#065f46" rx="4" stroke="#064e3b" stroke-width="0.7"/>
+<text x="510" y="525.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#ffffff" font-weight="700" text-anchor="middle">3.68×</text>
+<text x="510" y="534.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.4" fill="#d1fae5" text-anchor="middle">49.81 µs</text>
+<rect x="584" y="260" width="218" height="288" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+<text x="596" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.3" fill="#1f2328" font-weight="700">Windowed Prefill (FP32)</text>
+<rect x="596" y="286" width="194" height="18" fill="#eff6ff" rx="4" stroke="#bfdbfe"/>
+<text x="693.0" y="297.905" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.3" fill="#1e40af" font-weight="700" text-anchor="middle">Sole SM120 backend (vs torch)</text>
+<rect x="594" y="313" width="198" height="84" fill="#ffffff" rx="6" stroke="#cbd5e1"/>
+<text x="603" y="329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#1f2328" font-weight="700">Q = 128, KV = 262,144</text>
+<rect x="736" y="318" width="48" height="17" fill="#065f46" rx="3.5" stroke="#064e3b"/>
+<text x="760.0" y="329.51" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" fill="#ffffff" font-weight="700" text-anchor="middle">3.43×</text>
+<rect x="603" y="340" width="178" height="15" fill="#e2e8f0" rx="2.5" stroke="#94a3b8" stroke-width="0.6"/>
+<text x="608" y="351" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.9" fill="#334155" font-weight="600">torch.topk: 337.90 µs</text>
+<rect x="603" y="360" width="51.8" height="16" fill="#0b6b50" rx="2.5"/>
+<text x="660.8" y="371.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.1" fill="#065f46" font-weight="700">gvr_2: 98.42 µs</text>
+<text x="603" y="389" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.6" fill="#57606a">Prefill tier demoted 0 → 1 (≤99 KiB)</text>
+<rect x="594" y="407" width="198" height="84" fill="#ffffff" rx="6" stroke="#cbd5e1"/>
+<text x="603" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#1f2328" font-weight="700">Q = 512, KV = 262,144</text>
+<rect x="736" y="412" width="48" height="17" fill="#065f46" rx="3.5" stroke="#064e3b"/>
+<text x="760.0" y="423.51" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" fill="#ffffff" font-weight="700" text-anchor="middle">5.02×</text>
+<rect x="603" y="434" width="178" height="15" fill="#e2e8f0" rx="2.5" stroke="#94a3b8" stroke-width="0.6"/>
+<text x="608" y="445" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.9" fill="#334155" font-weight="600">torch.topk: 1,866.00 µs</text>
+<rect x="603" y="454" width="35.5" height="16" fill="#0b6b50" rx="2.5"/>
+<text x="644.5" y="465.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.1" fill="#065f46" font-weight="700">gvr_2: 371.91 µs</text>
+<text x="603" y="483" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.6" fill="#57606a">Prefill tier demoted 0 → 1 (≤99 KiB)</text>
+<rect x="594" y="503" width="198" height="36" fill="#fff5f5" rx="5" stroke="#fecaca"/>
+<text x="602" y="517" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.1" fill="#991b1b" font-weight="700">Honest decode crossover:</text>
+<text x="602" y="530" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.6" fill="#7f1d1d">radix leads B≤4 or L=16k; gvr_2 wins B≥32</text>
+<rect x="18" y="558" width="784" height="34" fill="#f8fafc" rx="6" stroke="#e2e8f0"/>
+<rect x="26" y="564" width="336" height="22" fill="#ecfdf5" rx="4" stroke="#a7f3d0"/>
+<text x="194.0" y="578.01" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.6" fill="#065f46" font-weight="700" text-anchor="middle">All 6 tests/topk_varlen/ files: 370 passed, 78 skipped (SM100-only)</text>
+<rect x="370" y="564" width="206" height="22" fill="#eff6ff" rx="4" stroke="#bfdbfe"/>
+<text x="473.0" y="578.01" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.6" fill="#1e40af" font-weight="700" text-anchor="middle">pre-commit (mypy + ruff + guard): PASS</text>
+<rect x="584" y="564" width="210" height="22" fill="#ffffff" rx="4" stroke="#cbd5e1"/>
+<text x="689.0" y="578.01" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.6" fill="#334155" font-weight="600" text-anchor="middle">SM121 (GB10, 48 SMs): routing-verified</text>
+</svg>
